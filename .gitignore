@@ -1,0 +1,20 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+credentials.json
+
+# Dependencies, caches, and editor state
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# These installed Anthropic skills use service-agreement terms, not an open license.
+skills/installed/synced/*/built-in-browser/
+skills/installed/synced/*/chrome-browser/
+skills/installed/synced/*/computer-use/
