@@ -1,6 +1,6 @@
 # Reusable Repos & Claude Skills
 
-A collection of reusable projects, templates and AI coding skills gathered from my work folder. Includes 4 projects, 1 video starter template, and 322 skills for Supabase, Postgres, and Remotion.
+A collection of reusable projects, templates and AI coding skills gathered from my work folder. Includes 4 projects, 1 video starter template, and 323 skills for Supabase, Postgres, and Remotion.
 
 ## Get started
 
@@ -73,6 +73,12 @@ These 30 skills live in [`skills/installed`](skills/installed). They were used t
 | [`plinkfx`](skills/installed/plinkfx) | Sound effects written as code | [maximilianfeix/plinkfx](https://github.com/maximilianfeix/plinkfx) `0ddad9d` | MIT code, CC0 sounds |
 | [`music-production`](skills/installed/music-production) | Composing and mixing music; needs a separate setup of about 4 GB | [owoevan-dev/music-skill](https://github.com/owoevan-dev/music-skill) `a1ac2f3` | MIT, with some GPL-3.0 scripts and Apache-2.0 audio data; notices are in the folder |
 
+### Plain-language replies
+
+| Skill | Use for |
+|---|---|
+| [`eli5`](skills/installed/eli5) | Short, clear answers for a busy reader: the main point first, then what to do, then only the details that matter |
+
 ### Used, install from source (not redistributed here)
 
 | Skill(s) | Install |
@@ -92,7 +98,7 @@ These 30 skills live in [`skills/installed`](skills/installed). They were used t
 ## Complete skill catalog
 
 <!-- BEGIN GENERATED SKILL CATALOG -->
-This catalog lists all **322 published skills**, including nested skill packs. Each link opens the full instructions. Descriptions come from each skill's own metadata.
+This catalog lists all **323 published skills**, including nested skill packs. Each link opens the full instructions. Descriptions come from each skill's own metadata.
 
 | Skill | What it is for |
 |---|---|
@@ -143,6 +149,7 @@ This catalog lists all **322 published skills**, including nested skill packs. E
 | [`design`](skills/installed/design/SKILL.md) | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, or MuAPI AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads. |
 | [`discovery-drafting`](skills/installed/discovery-drafting/SKILL.md) | For "pantsing", drafts without outlines, kernels, sprints, dead ends or "reconcile a chapter". NOT for planned or clue-dependent drafts (chapter-writing), reverse outline, subplot cuts or revision (revision-continuity). |
 | [`editorial-review`](skills/installed/editorial-review/SKILL.md) | Manage "sensitivity reader" briefs, real people, defamation, quotes, permissions, fair use, AI disclosure, similarity, "editorial round", "send to my editor", Word returns, collaboration and backups. NOT for rights deals (publishing) or reader review copy setup (feedback-triage). |
+| [`eli5`](skills/installed/eli5/SKILL.md) | Write replies in plain "explain like I'm 5" English for a busy reader who is juggling many things at once. Use when anyone says "eli5", "explain me", "in simple terms", "simple words", "I don't understand", "too much info", "dumb it down", "what does this mean" or "what should I do", or asks for a status update, summary or explanation of technical or business work. Also use it to rewrite an earlier long answer more simply. |
 | [`emil-design-eng`](skills/installed/emil-design-eng/SKILL.md) | This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible details that make software feel great. |
 | [`feedback-triage`](skills/installed/feedback-triage/SKILL.md) | Prepare a "review copy", collect beta notes via files or issues, map and synthesize reader or panel feedback. NOT for simulation (reader-panel), editor rounds (editorial-review) or submission and publishing readiness. |
 | [`find-animation-opportunities`](skills/installed/find-animation-opportunities/SKILL.md) | Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks "what could be animated here?" or wants to "make this feel more alive". For fixing existing animations, use improve-animations or review-animations instead. |
